@@ -1,0 +1,114 @@
+/* ==========================================================
+   Author       : Lakshit Tyagi
+   Organization : Xebia
+   Project      : Xebia Learning Management System (LMS)
+   File         : src/app/globals.css
+
+   Purpose:
+   Defines application-wide styling, CSS variables,
+   theme configurations, typography, resets, and
+   reusable design tokens.
+
+   Responsibilities:
+   - Global CSS reset.
+   - Tailwind CSS integration.
+   - Light theme variables.
+   - Dark theme variables.
+   - Shared color palette and branding tokens.
+   - Application-wide typography and backgrounds.
+========================================================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #f8fafc;
+  color: #111827;
+  font-family: Arial, Helvetica, sans-serif;
+}
+/**********************************/
+
+:root {
+
+    /* ==========================================
+       PRIMARY BRAND COLORS
+       ========================================== */
+
+    --primary-color: #6c1d5f;
+    --primary-second-color: #5b1e53;
+    --primary-tertiary-color: #793b74;
+    /* --primary-light: #efa7ff;
+    --primary-shadow: rgba(138, 1, 138, 0.25); */      /*Will implement later*/
+
+   /*Testimonial Gradient*/
+   --gradient1-xebia: #5b1e53;
+   --gradient2-xebia: #6c1d5f;
+
+
+    /* ==========================================
+       TEXT COLORS
+       ========================================== */
+
+    --text-primary: #000000;
+    --text-secondary: #444444;
+    --text-specials: rgb(255, 255, 255);
+
+    /* ==========================================
+       BACKGROUNDS
+       ========================================== */
+
+    --background: rgb(255, 255, 255);
+    --background-ui: rgba(108, 29, 95, 0.04);
+    --background-gradient1: rgba(255,255,255,.45);
+    --background-gradient2: rgba(255,255,255,.55);
+
+    /* ==========================================
+       BORDERS
+       ========================================== */
+
+    /* --border-light: rgba(255, 255, 255, 0.5);*/   /*Will implement later */
+
+    /* ==========================================
+   TRANSITIONS
+   ========================================== */
+
+   --transition-fast: 0.25s ease;
+   --transition-medium: 0.4s ease;
+   --transition-slow: 0.6s ease;
+}
+
+/**********************************/
+
+/* ==========================================
+   DARK THEME
+   ========================================== */
+
+[data-theme="dark"] {
+
+    --primary-color: #6c1d5f;
+    --primary-second-color: #793b74;
+    /* --primary-light: #d9b8ff; */
+
+    --text-primary: #ffffff;
+    --text-secondary: #d1d5db;
+    --text-special: #000000;
+
+   --background: #000000;
+   --background-ui: rgb(27, 11, 26);
+   --background-gradient1: rgba(0, 0, 0, 0.45);
+   --background-gradient2: rgba(0, 0, 0, 0.55);
+
+      /*Testimonial Gradient*/
+   --gradient1-xebia: #3b1838;
+   --gradient2-xebia: #291027;
+    /* --background-card: #1e293b; */
+
+    /* --border-primary: #bb86fc; */
+
+    /* --shadow-primary: rgba(187,134,252,0.4); */
+
+    /* --navbar-bg: rgba(15,23,42,0.9); */
+}
