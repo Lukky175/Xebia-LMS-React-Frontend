@@ -2,20 +2,20 @@
    Author       : Lakshit Tyagi
    Organization : Xebia
    Project      : Xebia Learning Management System (LMS)
-   File         : src/app/globals.css
+   File         : src/index.css
 
    Purpose:
-   Defines application-wide styling, CSS variables,
-   theme configurations, typography, resets, and
-   reusable design tokens.
+   Defines global styles, design tokens,
+   CSS variables, theme configuration,
+   and application-wide resets.
 
    Responsibilities:
    - Global CSS reset.
-   - Tailwind CSS integration.
-   - Light theme variables.
-   - Dark theme variables.
-   - Shared color palette and branding tokens.
-   - Application-wide typography and backgrounds.
+   - Typography.
+   - Light and Dark theme variables.
+   - Shared color palette.
+   - Global transitions.
+   - Reusable design tokens.
 ========================================================== */
 
 * {

@@ -1,3 +1,37 @@
+/**
+ * ==========================================================
+ * Author       : Lakshit Tyagi
+ * Organization : Xebia
+ * Project      : Xebia Learning Management System (LMS)
+ * File         : src/App.jsx
+ *
+ * Purpose:
+ * Serves as the root component of the application.
+ *
+ * Responsibilities:
+ * - Configure client-side routing.
+ * - Register shared layouts.
+ * - Define application routes.
+ * - Initialize global providers.
+ *
+ * Architecture:
+ * React Router is used to organize the application
+ * into logical route groups:
+ *
+ * • Marketing Layout
+ *     - /home
+ *     - /faq
+ *     - /contact
+ *
+ * • Authentication Layout
+ *     - /login
+ *
+ * • Dashboard Layout
+ *     - /dashboard
+ *
+ * ==========================================================
+ */
+
 import {
     BrowserRouter,
     Navigate,
@@ -36,14 +70,15 @@ function App() {
 
     return (
 
+        /* Makes theme state available throughout the entire application. */
         <ThemeProvider>
-
+            {/* Enables client-side routing using the HTML5 History API. */}
             <BrowserRouter>
 
                 <Routes>
-
+                    {/* Redirect the root URL to the Home page. */}
                     <Route path="/" element={ <Navigate to="/home"  replace/> }/>
-                    
+                    {/* Public marketing pages sharing the Navbar and Footer. */}
                     <Route element={ <MarketingLayout />}>
 
                         <Route path="/home" element={<HomePage />}/>
@@ -54,14 +89,14 @@ function App() {
 
                     </Route>
 
-
+                    {/* Authentication-related routes. */}
                     <Route element={<AuthLayout />}>
 
                         <Route path="/login" element={<LoginPage />} />
 
                     </Route>
 
-
+                    {/* Dashboard routes intended for authenticated users. */}
                     <Route element={ <DashboardLayout /> } >
 
                         <Route path="/dashboard" element={ <DashboardPage /> } />

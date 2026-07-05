@@ -1,13 +1,35 @@
+<!--
+==========================================================
+Author       : Lakshit Tyagi
+Organization : Xebia
+Project      : Xebia Learning Management System (LMS)
+File         : index.html
+
+Purpose:
+Root HTML document served by Vite.
+
+Responsibilities:
+- Define the application's root HTML structure.
+- Provide metadata for the browser.
+- Create the root DOM element where the
+  React application will be mounted.
+- Load the application's entry point.
+==========================================================
+-->
+
 <!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/svg+xml" href="/logo-light.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>frontend</title>
+    <title>Xebia LMS</title>
   </head>
   <body>
+    <!-- Root DOM node where React mounts
+         the entire application. -->
     <div id="root"></div>
+    <!-- Application entry point -->
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>
